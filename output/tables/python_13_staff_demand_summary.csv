@@ -1,0 +1,7 @@
+clinic_id,clinic_name,town,clinic_type,capacity_per_day,staff_count,staff_rows,weekly_hours,nurses,gps,appointments,nurse_visits,appointments_per_staff_row,appointments_per_weekly_hour,clinic_staff_count_minus_staff_rows
+CL003,Northgate Diagnostics,Uxbridge,Diagnostics,55,12,5,124.0,2,1,130,30,26.0,1.05,7
+CL006,Canal Walk Clinic,Brentford,General Practice,50,9,7,178.0,3,2,127,51,18.1,0.71,2
+CL005,Hillview Medical Hub,Acton,Mixed Service,75,16,9,272.0,2,5,103,33,11.4,0.38,7
+CL001,Riverside Clinic,Ealing,General Practice,85,18,13,318.0,5,3,127,76,9.8,0.4,5
+CL004,Westbridge Community Clinic,Southall,Community Care,60,14,12,342.0,5,4,117,83,9.8,0.34,2
+CL002,Green Park Health Centre,Hounslow,General Practice,70,15,14,416.5,2,7,96,27,6.9,0.23,1

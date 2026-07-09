@@ -1,0 +1,8 @@
+area,takeaway
+Clinic performance,CL006 Canal Walk Clinic has the highest appointment problem rate and the lowest average rating.
+Service pressure,Community Follow-up and Prescription Review have the highest appointment problem rates.
+Patient experience,"No-show, rescheduled, and clinic-cancelled appointments have much lower ratings than completed appointments."
+Referral risk,Cardiology and Community Nursing have the highest open-or-delayed referral shares.
+Prescription risk,Diabetes medication has the highest delayed prescription rate by medication group.
+Nurse visits,CL005 has the highest 15+ minute nurse-visit delay rate.
+Data caveat,waiting_days contains mismatches and future appointment outcomes exist because the dataset is synthetic.

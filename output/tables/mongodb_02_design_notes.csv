@@ -1,0 +1,5 @@
+design_area,decision,reason
+Main collection,patient_service_cases,The case is the operational unit for support and follow-up.
+Embedded events,events array,"Messages, reminders, status changes, and escalations form a timeline."
+Related appointments,related_appointments array,A case may reference several appointments without copying full appointment rows.
+Keep relational,"patients, appointments, staff, clinics",These are stable structured entities and suit SQL/Python/R analysis.

@@ -1,0 +1,2 @@
+documents,total_nested_events,sample_keys
+180,719,"case_id, patient_id, case_type, opened_date, case_status, priority, related_appointments, events, satisfaction_after_case"

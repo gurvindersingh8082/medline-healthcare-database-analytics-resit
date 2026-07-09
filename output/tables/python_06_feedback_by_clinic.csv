@@ -1,0 +1,7 @@
+clinic_id,clinic_name,town,feedback_records,avg_rating,complaint_rate_pct,avg_response_days
+CL006,Canal Walk Clinic,Brentford,63,2.79,49.21,3.52
+CL003,Northgate Diagnostics,Uxbridge,75,3.01,48.0,3.4
+CL002,Green Park Health Centre,Hounslow,51,3.02,41.18,2.73
+CL004,Westbridge Community Clinic,Southall,55,3.13,38.18,2.0
+CL005,Hillview Medical Hub,Acton,42,3.21,35.71,3.02
+CL001,Riverside Clinic,Ealing,64,3.23,25.0,2.0

@@ -1,0 +1,12 @@
+dataset,rows,columns,columns_list
+patients,250,7,"patient_id, age, gender, postcode_area, registered_clinic_id, long_term_condition, digital_access"
+clinics,6,6,"clinic_id, clinic_name, town, clinic_type, capacity_per_day, staff_count"
+staff,60,5,"staff_id, clinic_id, staff_role, weekly_hours, experience_years"
+appointments,700,10,"appointment_id, patient_id, clinic_id, service_type, booking_datetime, appointment_datetime, status, waiting_days, appointment_duration_min, reminder_sent"
+referrals,250,8,"referral_id, patient_id, appointment_id, target_service, created_date, referral_status, urgency, days_open"
+prescriptions,400,9,"prescription_id, patient_id, clinic_id, medication_group, request_date, processed_date, collection_date, prescription_status, processing_days"
+nurse_visits,300,9,"visit_id, patient_id, staff_id, clinic_id, scheduled_datetime, arrival_delay_min, visit_status, follow_up_required, travel_distance_km"
+patient_feedback,350,8,"feedback_id, patient_id, appointment_id, clinic_id, rating, complaint_flag, complaint_reason, response_days"
+digital_interactions,719,10,"case_id, patient_id, case_type, case_status, priority, event_no, timestamp, channel, event_type, note"
+data_dictionary,10,3,"file, description, key_fields"
+patient_service_cases_jsonl,180,9,"case_id, patient_id, case_type, opened_date, case_status, priority, related_appointments, events, satisfaction_after_case"

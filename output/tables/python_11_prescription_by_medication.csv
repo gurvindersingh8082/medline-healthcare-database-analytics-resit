@@ -1,0 +1,7 @@
+medication_group,prescriptions,delayed_rate_pct,avg_processing_days,uncollected_pct
+Diabetes medication,75,18.7,2.6,34.7
+Blood pressure medication,64,15.6,1.8,37.5
+Inhaler,61,13.1,2.8,26.2
+Antibiotics,72,12.5,1.9,30.6
+Repeat prescription,59,11.9,2.5,20.3
+Pain relief,69,11.6,2.2,30.4

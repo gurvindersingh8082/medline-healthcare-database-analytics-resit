@@ -1,0 +1,6 @@
+status,feedback_records,avg_rating,complaint_rate_pct,avg_waiting_days
+No-show,28,2.04,75.0,12.79
+Rescheduled,22,2.23,68.18,13.41
+Cancelled by clinic,45,2.27,68.89,14.42
+Cancelled by patient,48,2.62,52.08,5.58
+Completed,207,3.56,23.19,12.41

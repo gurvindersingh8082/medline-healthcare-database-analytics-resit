@@ -1,0 +1,7 @@
+service_type,appointments,avg_waiting_days,problem_rate_pct,no_show_rate_pct
+Community Follow-up,119,13.3,42.9,5.0
+Prescription Review,126,11.4,42.1,7.9
+Diagnostic Scan,123,13.0,39.0,6.5
+Nurse Appointment,117,12.6,38.5,7.7
+GP Consultation,104,13.3,37.5,9.6
+Blood Test,111,13.5,33.3,7.2

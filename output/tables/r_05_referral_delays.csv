@@ -1,0 +1,7 @@
+target_service,referrals,avg_days_open,max_days_open,open_or_delayed_pct
+Cardiology,45,23.1,74,51.1
+Community Nursing,53,27.7,73,47.2
+Physiotherapy,38,25.5,75,44.7
+Dermatology,42,23.2,71,38.1
+Diagnostics,35,26.4,72,31.4
+Mental Health,37,26.2,71,29.7

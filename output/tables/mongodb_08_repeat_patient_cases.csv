@@ -1,0 +1,16 @@
+patient_id,cases,open_cases,case_types
+P0084,3,1,"['Appointment issue', 'Prescription support']"
+P0194,3,1,"['Appointment issue', 'Online consultation', 'Referral query']"
+P0147,3,0,"['Online consultation', 'Referral query']"
+P0246,3,0,"['Online consultation', 'Prescription support', 'Referral query']"
+P0022,2,2,"['Online consultation', 'Prescription support']"
+P0023,2,2,['Online consultation']
+P0089,2,2,"['Community visit query', 'Referral query']"
+P0110,2,2,"['Appointment issue', 'Community visit query']"
+P0146,2,2,['Online consultation']
+P0188,2,2,"['Appointment issue', 'Online consultation']"
+P0008,2,1,"['Appointment issue', 'Prescription support']"
+P0021,2,1,"['Online consultation', 'Referral query']"
+P0030,2,1,"['Community visit query', 'Prescription support']"
+P0037,2,1,['Prescription support']
+P0044,2,1,['Appointment issue']

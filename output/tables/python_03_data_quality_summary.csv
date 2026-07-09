@@ -1,0 +1,13 @@
+check,value,risk
+duplicate patient_id,0,Primary key should be unique
+duplicate appointment_id,0,Primary key should be unique
+duplicate referral_id,0,Primary key should be unique
+duplicate prescription_id,0,Primary key should be unique
+duplicate visit_id,0,Primary key should be unique
+appointment patient_id orphans,0,Broken patient join
+appointment clinic_id orphans,0,Broken clinic join
+feedback appointment_id orphans,0,Broken feedback join
+nurse visit staff_id orphans,0,Broken staff join
+waiting_days mismatches,81,Waiting-time metric may be unreliable
+future appointments after 2026-07-09,22,Synthetic future outcomes need caveat
+appointments with multiple feedback records,65,Feedback grain is not one row per appointment

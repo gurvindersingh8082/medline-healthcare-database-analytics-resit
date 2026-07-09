@@ -1,0 +1,5 @@
+check,value
+appointment_id duplicate rows,0
+waiting_days mismatches,81
+future appointments after 2026-07-09,22
+feedback appointment IDs with multiple records,65

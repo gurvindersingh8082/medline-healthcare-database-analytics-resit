@@ -1,0 +1,7 @@
+name,key,unique
+_id_,"SON([('_id', 1)])",False
+idx_case_id_unique,"SON([('case_id', 1)])",True
+idx_patient_id,"SON([('patient_id', 1)])",False
+idx_status_priority,"SON([('case_status', 1), ('priority', 1)])",False
+idx_opened_date,"SON([('opened_date', 1)])",False
+idx_event_type,"SON([('events.event_type', 1)])",False

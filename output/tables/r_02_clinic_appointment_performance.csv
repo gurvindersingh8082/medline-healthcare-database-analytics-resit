@@ -1,0 +1,7 @@
+clinic_id,clinic_name,town,appointments,completed,cancelled,no_show,rescheduled,avg_waiting_days,problem_rate_pct
+CL006,Canal Walk Clinic,Brentford,127,63,38,14,12,13.1,50.4
+CL002,Green Park Health Centre,Hounslow,96,58,24,3,11,13.8,39.6
+CL001,Riverside Clinic,Ealing,127,77,32,14,4,12.6,39.4
+CL003,Northgate Diagnostics,Uxbridge,130,80,35,6,9,12,38.5
+CL004,Westbridge Community Clinic,Southall,117,76,23,9,9,12.3,35
+CL005,Hillview Medical Hub,Acton,103,73,17,5,8,13.5,29.1

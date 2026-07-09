@@ -1,0 +1,7 @@
+clinic_id,clinic_name,prescriptions,delayed_rate_pct,avg_processing_days,uncollected_pct
+CL005,Hillview Medical Hub,78,16.7,2.3,26.9
+CL003,Northgate Diagnostics,80,16.2,2.2,27.5
+CL001,Riverside Clinic,66,15.2,2.3,33.3
+CL006,Canal Walk Clinic,66,13.6,2.2,30.3
+CL002,Green Park Health Centre,46,13.0,2.4,28.3
+CL004,Westbridge Community Clinic,64,7.8,2.5,35.9

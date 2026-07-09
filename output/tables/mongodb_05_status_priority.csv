@@ -1,0 +1,10 @@
+case_status,priority,cases
+Closed,High,16
+Closed,Low,39
+Closed,Medium,40
+Escalated,High,3
+Escalated,Low,6
+Escalated,Medium,14
+Open,High,12
+Open,Low,25
+Open,Medium,25

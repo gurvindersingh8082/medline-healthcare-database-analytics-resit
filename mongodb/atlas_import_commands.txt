@@ -1,0 +1,7 @@
+# MongoDB Atlas import commands for the MedLine resit dataset
+# Replace the URI placeholder with your real Atlas connection string.
+
+mongoimport --uri "mongodb+srv://<username>:<password>@<cluster-url>/medline_resit" ^
+  --collection patient_service_cases ^
+  --file "medline_resit_dataset\patient_service_cases.jsonl" ^
+  --type json

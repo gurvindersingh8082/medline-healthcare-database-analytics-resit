@@ -1,0 +1,7 @@
+events,event_type,cases
+137,status_changed,99
+125,message_received,91
+123,staff_note,96
+117,reminder_sent,84
+115,patient_reply,89
+102,escalation,82

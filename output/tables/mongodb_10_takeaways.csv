@@ -1,0 +1,6 @@
+area,takeaway
+Document design,Embedding events inside each service case fits the case timeline and reduces joins.
+CRUD,"The notebook demonstrates create, read, update, and delete using a disposable demo case."
+Aggregations,"Status, priority, case type, nested event type, and repeat-patient pipelines support operational decisions."
+Indexes,"Indexes cover case lookup, patient history, status-priority queues, opened date, and event type."
+Optimisation caveat,Before/after explain-plan metrics must be captured in Atlas because local mock mode has no real query planner.
